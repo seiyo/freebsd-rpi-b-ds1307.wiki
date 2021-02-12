@@ -4,6 +4,8 @@ May not applicable to pre-12.
 
 I'm not sure but it seems that DS1307 VCC requires 5V (not 3.3V) when the battery cell is connected to VBAT. Check the datasheet.
 
+I would like to show my greatest appreciation to Phishfry's [this post](https://forums.freebsd.org/threads/rtc-on-raspberrypi3.63448/) in 2017
+
 # Put ds1307.dtbo in /boot/msdos/overlays/
 ```
 root@:~ # fetch -o /boot/msdos/overlays https://github.com/seiyo/freebsd-rpi-b-ds1307/raw/main/ds1307.dtbo
